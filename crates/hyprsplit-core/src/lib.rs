@@ -4,6 +4,8 @@ pub mod dispatch;
 pub mod mapping;
 pub mod model;
 mod target;
+#[cfg(test)]
+mod tests;
 
 pub use api::{
     format_monitor_json, format_socket2_payload, format_state_json, format_state_text,
