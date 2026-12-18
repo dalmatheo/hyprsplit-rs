@@ -1,9 +1,14 @@
+pub mod api;
 pub mod config;
 pub mod dispatch;
 pub mod mapping;
 pub mod model;
 mod target;
 
+pub use api::{
+    format_monitor_json, format_socket2_payload, format_state_json, format_state_text,
+    format_waybar_json, json_escape,
+};
 pub use config::{SplitConfig, MAX_COUNT, MIN_COUNT};
 pub use dispatch::{
     plan_change_monitor, plan_cycle, plan_grab_rogue_windows, plan_move_to_workspace,
