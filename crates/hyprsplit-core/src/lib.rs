@@ -1,8 +1,14 @@
 pub mod config;
+pub mod dispatch;
 pub mod mapping;
 pub mod model;
+mod target;
 
 pub use config::{SplitConfig, MAX_COUNT, MIN_COUNT};
+pub use dispatch::{
+    plan_change_monitor, plan_cycle, plan_grab_rogue_windows, plan_move_to_workspace,
+    plan_swap_active_workspaces, plan_workspace, DispatchAction,
+};
 pub use mapping::{
     build_state_view, global_to_local, local_to_global, range_for_slot, workspace_rules, SlotMap,
 };
