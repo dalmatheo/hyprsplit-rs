@@ -4,6 +4,7 @@ members = [
     "crates/hyprsplit-core",
     "crates/hyprsplit-plugin",
     "crates/hyprsplit-client",
+    "bins/hyprsplit-ctl",
 ]
 
 [workspace.package]

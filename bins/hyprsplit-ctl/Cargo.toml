@@ -1,0 +1,11 @@
+[package]
+name = "hyprsplit-ctl"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "CLI and Waybar module bridge for hyprsplit-rs."
+
+[dependencies]
+hyprsplit-client = { path = "../../crates/hyprsplit-client" }
+hyprsplit-core = { path = "../../crates/hyprsplit-core" }
