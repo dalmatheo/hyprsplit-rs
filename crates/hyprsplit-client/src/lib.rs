@@ -1,6 +1,8 @@
 mod decode;
 mod json;
 mod socket;
+#[cfg(test)]
+mod tests;
 mod types;
 
 pub use decode::{parse_monitor_json, parse_state_json};
