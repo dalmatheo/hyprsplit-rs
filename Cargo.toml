@@ -3,6 +3,7 @@ resolver = "2"
 members = [
     "crates/hyprsplit-core",
     "crates/hyprsplit-plugin",
+    "crates/hyprsplit-client",
 ]
 
 [workspace.package]
