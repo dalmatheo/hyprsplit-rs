@@ -1,0 +1,15 @@
+[package]
+name = "hyprsplit-plugin"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Hyprland 0.57+ split-monitor-workspaces plugin."
+
+[lib]
+name = "hyprsplit_rs"
+crate-type = ["staticlib"]
+test = false
+
+[dependencies]
+hyprsplit-core = { path = "../hyprsplit-core" }
