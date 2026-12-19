@@ -1,0 +1,14 @@
+[repository]
+name = "hyprsplit-rs"
+authors = ["dalmatheo"]
+commit_pins = [
+]
+
+[hyprsplit]
+description = "Per-monitor split workspaces plugin written in Rust"
+authors = ["dalmatheo"]
+output = "target/release/libhyprsplit.so"
+build = [
+    "cargo build --release --locked -p hyprsplit-plugin",
+    "make plugin"
+]
