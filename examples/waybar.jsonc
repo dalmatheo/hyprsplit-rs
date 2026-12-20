@@ -1,0 +1,10 @@
+{
+  "custom/hyprsplit": {
+    "exec": "hyprsplit-ctl waybar --follow",
+    "return-type": "json",
+    "on-scroll-up": "hyprsplit-ctl dispatch cycleworkspaces -1",
+    "on-scroll-down": "hyprsplit-ctl dispatch cycleworkspaces +1",
+    "on-click": "hyprsplit-ctl dispatch workspace empty",
+    "on-click-right": "hyprsplit-ctl dispatch workspace previous"
+  }
+}
