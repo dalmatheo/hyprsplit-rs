@@ -2,6 +2,7 @@
 name = "hyprsplit-rs"
 authors = ["dalmatheo"]
 commit_pins = [
+    ["11cbc6c577b84ffb1edf4df3fc5b6128c3ae6947", "ad2895ebdfd68a8a0d75e39994e10693dd050631"] # v0.57.2
 ]
 
 [hyprsplit]
